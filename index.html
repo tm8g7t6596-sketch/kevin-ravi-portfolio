@@ -206,6 +206,42 @@
       @media (max-width: 700px) {
         .ksh-details { grid-template-columns: 1fr; }
       }
+      .space-projects {
+        display: grid;
+        gap: 42px;
+        margin: 36px 0;
+      }
+      .space-project {
+        border-top: 1px solid #b6a48b;
+        padding-top: 22px;
+      }
+      .space-project h4 {
+        font: 400 clamp(26px, 4vw, 36px)/1.15 Georgia, serif;
+        margin: 0 0 8px;
+      }
+      .space-project > p {
+        max-width: 760px;
+        margin: 0 0 18px;
+      }
+      .space-gallery {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 16px;
+      }
+      .space-gallery figure { margin: 0; min-width: 0; }
+      .space-gallery img {
+        display: block;
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        object-fit: cover;
+      }
+      .space-gallery figcaption {
+        font-size: 13px;
+        margin-top: 7px;
+      }
+      @media (max-width: 700px) {
+        .space-gallery { grid-template-columns: 1fr; }
+      }
     </style>
     <script type="application/ld+json">
       {
@@ -344,6 +380,58 @@
           <a href="https://www.designboom.com/technology/connected-kosmos-smart-helmet-motorcycle-accidents-09-07-2020/">Designboom — septembre 2020</a>
           <a href="https://mototribu.com/accessoire-ksh-un-casque-connecte-pour-sauver-encore-plus-de-vies-sur-la-route/">Mototribu — juillet 2020</a>
           <a href="https://hypeandhyper.com/this-smart-helmet-will-even-call-an-ambulance-if-needed/">Hype&amp;Hyper — septembre 2020</a>
+        </div>
+
+        <h3>Architecture intérieure</h3>
+        <p class="intro">Des lieux pensés dans leur ensemble : atmosphère, circulation, matières et usages.</p>
+        <div class="space-projects">
+          <article class="space-project">
+            <h4>Madinina</h4>
+            <p>Une maison aux accents tropicaux, ouverte sur la terrasse et la piscine.</p>
+            <div class="space-gallery">
+              <figure><img src="madinina-piscine-exterieur.webp" alt="Terrasse et piscine du projet Madinina" loading="lazy"><figcaption>Terrasse et espace piscine</figcaption></figure>
+              <figure><img src="madinina-sejour-cuisine-vue-large.webp" alt="Vue d’ensemble du séjour et de la cuisine Madinina" loading="lazy"><figcaption>Séjour et cuisine — vue d’ensemble</figcaption></figure>
+              <figure><img src="madinina-sejour-accent-corail.webp" alt="Salle à manger aux assises orange et mur terracotta, projet Madinina" loading="lazy"><figcaption>Séjour et salle à manger — mur terracotta</figcaption></figure>
+            </div>
+          </article>
+
+          <article class="space-project">
+            <h4>Love Room — Suite 01</h4>
+            <p>Une suite organisée autour du salon, de l’espace bain et d’une arche qui relie les volumes.</p>
+            <div class="space-gallery">
+              <figure><img src="loveroom-01-suite-vue-large.webp" alt="Vue de la suite Love Room 01 depuis le lit" loading="lazy"><figcaption>La suite — perspective depuis le lit</figcaption></figure>
+              <figure><img src="loveroom-01-baignoire.webp" alt="Baignoire et douche dans la suite Love Room 01" loading="lazy"><figcaption>L’espace bain et ses matières</figcaption></figure>
+              <figure><img src="loveroom-01-salon-arche.webp" alt="Salon et arche en bois dans la suite Love Room 01" loading="lazy"><figcaption>Salon et arche en bois</figcaption></figure>
+            </div>
+          </article>
+
+          <article class="space-project">
+            <h4>Love Room — Suite 02</h4>
+            <p>Une ambiance plus feutrée, rythmée par les claustras, les matières chaudes et l’espace bain.</p>
+            <div class="space-gallery">
+              <figure><img src="loveroom-02-espace-spa-vue-large.webp" alt="Vue d’ensemble de l’espace spa Love Room 02" loading="lazy"><figcaption>Espace spa — vue d’ensemble</figcaption></figure>
+              <figure><img src="loveroom-02-bain-et-suite.webp" alt="Baignoire et chambre dans la suite Love Room 02" loading="lazy"><figcaption>Baignoire et chambre</figcaption></figure>
+            </div>
+          </article>
+
+          <article class="space-project">
+            <h4>Bleu Minor</h4>
+            <p>Un projet de coworking conçu autour des espaces de travail, de la circulation et de l’ouverture sur l’extérieur.</p>
+            <div class="space-gallery">
+              <figure><img src="bleu-minor-coworking-vue-large.webp" alt="Vue d’ensemble de l’espace de coworking Bleu Minor" loading="lazy"><figcaption>Espace de coworking — vue d’ensemble</figcaption></figure>
+              <figure><img src="bleu-minor-coworking-escalier.webp" alt="Escalier et circulation dans l’espace de coworking Bleu Minor" loading="lazy"><figcaption>Escalier et circulation</figcaption></figure>
+              <figure><img src="bleu-minor-facade.webp" alt="Vue extérieure du projet Bleu Minor" loading="lazy"><figcaption>Façade et aménagement extérieur</figcaption></figure>
+            </div>
+          </article>
+
+          <article class="space-project">
+            <h4>Salle de bains Perrin</h4>
+            <p>Une salle de bains sous combles où baignoire, douche et double vasque composent avec le bois et le blanc.</p>
+            <div class="space-gallery">
+              <figure><img src="sdb-perrin-vue-generale.webp" alt="Vue générale de la salle de bains Perrin sous combles" loading="lazy"><figcaption>Vue générale</figcaption></figure>
+              <figure><img src="sdb-perrin-baignoire-douche.webp" alt="Baignoire et douche dans la salle de bains Perrin" loading="lazy"><figcaption>Baignoire et douche</figcaption></figure>
+            </div>
+          </article>
         </div>
       </section>
       <section>
