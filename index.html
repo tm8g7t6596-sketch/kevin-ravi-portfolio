@@ -275,6 +275,14 @@
         .arch-case { padding: 24px 0; }
         .arch-palette { gap: 5px; }
       }
+      /* Stratégie — synthèse des compétences */
+      .strategy-board { margin: 48px 0 0; padding: clamp(18px, 4vw, 36px); background: #e5e9e1; }
+      .strategy-board > h3 { font: 400 clamp(30px, 5vw, 52px)/1.12 Georgia, serif; margin: 12px 0 20px; }
+      .strategy-board .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin-top: 32px; }
+      .strategy-board .tile h4 { font: 400 24px/1.2 Georgia, serif; margin: 12px 0; }
+      .strategy-board .tile p { font-size: 15px; }
+      .strategy-signature { font: italic 22px/1.4 Georgia, serif; margin: 12px 0 0; }
+      @media (max-width: 700px) { .strategy-board .grid { grid-template-columns: 1fr; } }
     </style>
     <script type="application/ld+json">
       {
@@ -376,8 +384,31 @@
         </div>
         <p class="disclaimer">Explorations conceptuelles indépendantes.</p>
         <div class="creative-links">
-          <a href="https://www.behance.net/kamelopus">Découvrir mes créations sur Behance</a>
-          <a href="https://heroiks.com/">Découvrir Heroiks</a>
+          <a href="https://www.behance.net/kamelopus" target="_blank" rel="noopener noreferrer">Découvrir mes créations sur Behance</a>
+          <a href="https://heroiks.com/" target="_blank" rel="noopener noreferrer">Découvrir Heroiks</a>
+        </div>
+        <div class="strategy-board">
+          <p class="eyebrow">Stratégie · Communication · Développement</p>
+          <h3>Donner du sens. Créer de la valeur.</h3>
+          <p class="intro">Au-delà de la création visuelle, j’inscris chaque projet dans une réflexion stratégique globale, en associant identité, compréhension des publics, objectifs commerciaux et développement.</p>
+          <div class="grid">
+            <article class="tile">
+              <span>01</span>
+              <h4>Construire une marque.</h4>
+              <p>Positionnement, territoire de marque, identité visuelle, discours et cohérence des points de contact.</p>
+            </article>
+            <article class="tile">
+              <span>02</span>
+              <h4>Créer une campagne.</h4>
+              <p>Concept créatif, définition des cibles, messages, choix des canaux et déploiement multicanal.</p>
+            </article>
+            <article class="tile">
+              <span>03</span>
+              <h4>Développer un produit.</h4>
+              <p>Analyse du marché, proposition de valeur, stratégie de lancement, partenariats et feuille de route opérationnelle.</p>
+            </article>
+          </div>
+          <p class="strategy-signature">Relier la pertinence stratégique à la force créative et à la réalité opérationnelle.</p>
         </div>
       </section>
 
@@ -410,9 +441,9 @@
         <p>Fondateur de KSH, j'ai porté la vision du produit et coordonné son développement avec des partenaires techniques et industriels. L'aventure a notamment conduit à deux participations au CES de Las Vegas, en 2019 et 2020.</p>
         <h3>Ils en ont parlé.</h3>
         <div class="ksh-press">
-          <a href="https://www.designboom.com/technology/connected-kosmos-smart-helmet-motorcycle-accidents-09-07-2020/">Designboom — septembre 2020</a>
-          <a href="https://mototribu.com/accessoire-ksh-un-casque-connecte-pour-sauver-encore-plus-de-vies-sur-la-route/">Mototribu — juillet 2020</a>
-          <a href="https://hypeandhyper.com/this-smart-helmet-will-even-call-an-ambulance-if-needed/">Hype&amp;Hyper — septembre 2020</a>
+          <a href="https://www.designboom.com/technology/connected-kosmos-smart-helmet-motorcycle-accidents-09-07-2020/" target="_blank" rel="noopener noreferrer">Designboom — septembre 2020</a>
+          <a href="https://mototribu.com/accessoire-ksh-un-casque-connecte-pour-sauver-encore-plus-de-vies-sur-la-route/" target="_blank" rel="noopener noreferrer">Mototribu — juillet 2020</a>
+          <a href="https://hypeandhyper.com/this-smart-helmet-will-even-call-an-ambulance-if-needed/" target="_blank" rel="noopener noreferrer">Hype&amp;Hyper — septembre 2020</a>
         </div>
 
         <!-- Archiflow — dossier éditorial -->
@@ -474,7 +505,7 @@
             
           </article>
           <p class="arch-note">Perspectives de conception · Palettes chromatiques interprétées à partir des ambiances.</p>
-          <a href="https://sites.google.com/view/archiflow-studio/nos-r%C3%A9alisations">Découvrir Archiflow Studio</a>
+          <a href="https://sites.google.com/view/archiflow-studio/nos-r%C3%A9alisations" target="_blank" rel="noopener noreferrer">Découvrir Archiflow Studio</a>
         </article>
       </section>
       <section>
@@ -484,7 +515,7 @@
       <section class="contact" id="contact">
         <h2>Construisons la suite.</h2>
         <p>Ouvert aux opportunités professionnelles et aux collaborations.</p>
-        <a href="https://www.linkedin.com/in/kevinravi/">Échanger sur LinkedIn</a>
+        <a href="https://www.linkedin.com/in/kevinravi/" target="_blank" rel="noopener noreferrer">Échanger sur LinkedIn</a>
       </section>
     </main>
     <footer>Kevin Ravi — Portfolio professionnel</footer>
