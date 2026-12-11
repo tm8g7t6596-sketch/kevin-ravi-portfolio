@@ -185,6 +185,27 @@
           font-size:23px
         }
       }
+    
+      /* KSH — étude de cas industrielle */
+      .ksh-board {
+        background: #222725;
+        color: #f5f1e8;
+        padding: clamp(18px, 4vw, 42px);
+        margin: 30px 0;
+      }
+      .ksh-board .eyebrow { color: #c1cbbf; }
+      .ksh-board h3 {
+        font: 400 clamp(36px, 6vw, 72px)/1.1 Georgia, serif;
+        margin: 12px 0 24px;
+      }
+      .ksh-board figure { margin: 0; }
+      .ksh-board img { display: block; width: 100%; height: auto; }
+      .ksh-board figcaption { font-size: 12px; color: #c1cbbf; margin-top: 8px; }
+      .ksh-details { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 18px; }
+      .ksh-press { display: flex; flex-wrap: wrap; gap: 24px; }
+      @media (max-width: 700px) {
+        .ksh-details { grid-template-columns: 1fr; }
+      }
     </style>
     <script type="application/ld+json">
       {
@@ -234,7 +255,7 @@
           </article>
           <article class="tile">
             <span>02</span>
-            <h3>Concevoir.</h3>
+            <h3><a href="#concevoir">Concevoir.</a></h3>
             <p>Design, innovation produit et architecture intérieure.</p>
           </article>
           <article class="tile">
@@ -288,6 +309,40 @@
         <div class="creative-links">
           <a href="https://www.behance.net/kamelopus">Découvrir mes créations sur Behance</a>
           <a href="https://heroiks.com/">Découvrir Heroiks</a>
+        </div>
+      </section>
+
+      <!-- Concevoir — KSH, étude de cas -->
+      <section id="concevoir" class="creative">
+        <p class="eyebrow">02 / Design &amp; innovation</p>
+        <h2>Concevoir.</h2>
+        <p class="creative-lead">De l'imagination à la matière.</p>
+        <article class="ksh-board">
+          <p class="eyebrow">KSH / Kosmos Smart Helmets</p>
+          <h3>Le design au service de la vie.</h3>
+          <figure>
+            <img src="https://mototribu.com/wp-content/uploads/2020/07/ACCESSOIRE-KSH-un-casque-connect%C3%A9-pour-sauver-encore-plus-de-vies-sur-la-route_1.jpg" alt="Casque connecté KSH, visuel de présentation" loading="lazy">
+            <figcaption>Archive produit KSH — publication Mototribu, juillet 2020.</figcaption>
+          </figure>
+          <div class="ksh-details">
+            <figure>
+              <img src="https://hypeandhyper.com/content/images/2022/06/kosmos-smart-helmet-motorcycle-connected-safety-designboom05-3.jpg" alt="Vue du casque Kosmos Smart Helmets" loading="lazy">
+              <figcaption>Archive KSH — via Hype&amp;Hyper / Designboom.</figcaption>
+            </figure>
+            <figure>
+              <img src="https://hypeandhyper.com/content/images/2022/06/kosmos-smart-helmet-motorcycle-connected-safety-designboom03-1-1.jpg" alt="Détail du design du casque KSH" loading="lazy">
+              <figcaption>Archive KSH — via Hype&amp;Hyper / Designboom.</figcaption>
+            </figure>
+          </div>
+          <p>Un projet entrepreneurial né d'une conviction : améliorer la sécurité des motards sans renoncer au design. Un casque connecté pensé autour de la visibilité, de la commande vocale et de l'alerte en cas d'accident.</p>
+          <p class="eyebrow">Vision produit · Prototypage · Coordination industrielle · Financement</p>
+        </article>
+        <p>Fondateur de KSH, j'ai porté la vision du produit et coordonné son développement avec des partenaires techniques et industriels. L'aventure a notamment conduit à deux participations au CES de Las Vegas, en 2019 et 2020.</p>
+        <h3>Ils en ont parlé.</h3>
+        <div class="ksh-press">
+          <a href="https://www.designboom.com/technology/connected-kosmos-smart-helmet-motorcycle-accidents-09-07-2020/">Designboom — septembre 2020</a>
+          <a href="https://mototribu.com/accessoire-ksh-un-casque-connecte-pour-sauver-encore-plus-de-vies-sur-la-route/">Mototribu — juillet 2020</a>
+          <a href="https://hypeandhyper.com/this-smart-helmet-will-even-call-an-ambulance-if-needed/">Hype&amp;Hyper — septembre 2020</a>
         </div>
       </section>
       <section>
