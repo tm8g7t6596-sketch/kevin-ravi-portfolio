@@ -242,6 +242,39 @@
       @media (max-width: 700px) {
         .space-gallery { grid-template-columns: 1fr; }
       }
+      /* Archiflow — composition éditoriale */
+      .arch-board {
+        background: #eae4d8;
+        color: #242724;
+        padding: clamp(18px, 4vw, 42px);
+        margin: 56px 0 30px;
+      }
+      .arch-board > h3 {
+        font: 400 clamp(36px, 6vw, 72px)/1.1 Georgia, serif;
+        margin: 12px 0 24px;
+        max-width: 800px;
+      }
+      .arch-intro { max-width: 680px; font-size: 19px; margin-bottom: 36px; }
+      .arch-case { border-top: 1px solid #b6a48b; padding: 32px 0 40px; }
+      .arch-case-head { display: grid; grid-template-columns: 1.2fr 1fr; gap: 8px 32px; align-items: end; margin-bottom: 24px; }
+      .arch-case-head .eyebrow { grid-column: 1 / -1; margin: 0; }
+      .arch-case h4 { font: 400 clamp(30px, 4.5vw, 48px)/1.1 Georgia, serif; margin: 0; }
+      .arch-case-head > p:last-child { font-size: 15px; margin: 0; }
+      .arch-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 16px; }
+      .arch-gallery figure { margin: 0; min-width: 0; }
+      .arch-gallery figure:first-child { grid-column: 1 / -1; }
+      .arch-gallery img { width: 100%; height: auto; display: block; }
+      .arch-gallery figcaption { font-size: 12px; color: #52675b; margin-top: 8px; }
+      .arch-palette { display: flex; gap: 10px; margin-top: 24px; }
+      .arch-palette span { flex: 1; font-size: 11px; }
+      .arch-palette i { display: block; height: 34px; margin-bottom: 5px; }
+      .arch-note { font-size: 12px; color: #52675b; }
+      @media (max-width: 700px) {
+        .arch-case-head, .arch-gallery { grid-template-columns: 1fr; }
+        .arch-case-head { gap: 12px; }
+        .arch-case { padding: 24px 0; }
+        .arch-palette { gap: 5px; }
+      }
     </style>
     <script type="application/ld+json">
       {
@@ -382,57 +415,67 @@
           <a href="https://hypeandhyper.com/this-smart-helmet-will-even-call-an-ambulance-if-needed/">Hype&amp;Hyper — septembre 2020</a>
         </div>
 
-        <h3>Architecture intérieure</h3>
-        <p class="intro">Des lieux pensés dans leur ensemble : atmosphère, circulation, matières et usages.</p>
-        <div class="space-projects">
-          <article class="space-project">
-            <h4>Madinina</h4>
-            <p>Une maison aux accents tropicaux, ouverte sur la terrasse et la piscine.</p>
-            <div class="space-gallery">
-              <figure><img src="madinina-piscine-exterieur.webp" alt="Terrasse et piscine du projet Madinina" loading="lazy"><figcaption>Terrasse et espace piscine</figcaption></figure>
-              <figure><img src="madinina-sejour-cuisine-vue-large.webp" alt="Vue d’ensemble du séjour et de la cuisine Madinina" loading="lazy"><figcaption>Séjour et cuisine — vue d’ensemble</figcaption></figure>
-              <figure><img src="madinina-sejour-accent-corail.webp" alt="Salle à manger aux assises orange et mur terracotta, projet Madinina" loading="lazy"><figcaption>Séjour et salle à manger — mur terracotta</figcaption></figure>
-            </div>
-          </article>
-
-          <article class="space-project">
-            <h4>Love Room — Suite 01</h4>
-            <p>Une suite organisée autour du salon, de l’espace bain et d’une arche qui relie les volumes.</p>
-            <div class="space-gallery">
+        <!-- Archiflow — dossier éditorial -->
+        <article class="arch-board" id="archiflow">
+          <p class="eyebrow">Archiflow Studio / Architecture intérieure</p>
+          <h3>L'espace comme matière à créer.</h3>
+          <p class="arch-intro">Imaginer des lieux, révéler leur potentiel et réinventer les usages. Une approche sensible de l'espace, de la lumière et des matières.</p>
+          <article class="arch-case">
+            <header class="arch-case-head">
+              <p class="eyebrow">01 / Love Room</p>
+              <h4>L’architecture des sens.</h4>
+              <p>Deux suites, deux atmosphères. Des volumes sculptés par les arches, les claustras et la lumière.</p>
+            </header>
+            <div class="arch-gallery">
               <figure><img src="loveroom-01-suite-vue-large.webp" alt="Vue de la suite Love Room 01 depuis le lit" loading="lazy"><figcaption>La suite — perspective depuis le lit</figcaption></figure>
               <figure><img src="loveroom-01-baignoire.webp" alt="Baignoire et douche dans la suite Love Room 01" loading="lazy"><figcaption>L’espace bain et ses matières</figcaption></figure>
               <figure><img src="loveroom-01-salon-arche.webp" alt="Salon et arche en bois dans la suite Love Room 01" loading="lazy"><figcaption>Salon et arche en bois</figcaption></figure>
-            </div>
-          </article>
-
-          <article class="space-project">
-            <h4>Love Room — Suite 02</h4>
-            <p>Une ambiance plus feutrée, rythmée par les claustras, les matières chaudes et l’espace bain.</p>
-            <div class="space-gallery">
               <figure><img src="loveroom-02-espace-spa-vue-large.webp" alt="Vue d’ensemble de l’espace spa Love Room 02" loading="lazy"><figcaption>Espace spa — vue d’ensemble</figcaption></figure>
               <figure><img src="loveroom-02-bain-et-suite.webp" alt="Baignoire et chambre dans la suite Love Room 02" loading="lazy"><figcaption>Baignoire et chambre</figcaption></figure>
             </div>
+            <div class="arch-palette" aria-label="Palette d’ambiance"><span><i style="background:#67483b"></i>Bois</span><span><i style="background:#b18768"></i>Terre</span><span><i style="background:#d6c5af"></i>Sable</span><span><i style="background:#35352e"></i>Graphite</span></div>
           </article>
-
-          <article class="space-project">
-            <h4>Bleu Minor</h4>
-            <p>Un projet de coworking conçu autour des espaces de travail, de la circulation et de l’ouverture sur l’extérieur.</p>
-            <div class="space-gallery">
+          <article class="arch-case">
+            <header class="arch-case-head">
+              <p class="eyebrow">02 / Bleu Minor</p>
+              <h4>Au fil des idées.</h4>
+              <p>Un projet de coworking où les espaces de travail, les circulations et l’ouverture sur l’extérieur se répondent.</p>
+            </header>
+            <div class="arch-gallery">
               <figure><img src="bleu-minor-coworking-vue-large.webp" alt="Vue d’ensemble de l’espace de coworking Bleu Minor" loading="lazy"><figcaption>Espace de coworking — vue d’ensemble</figcaption></figure>
               <figure><img src="bleu-minor-coworking-escalier.webp" alt="Escalier et circulation dans l’espace de coworking Bleu Minor" loading="lazy"><figcaption>Escalier et circulation</figcaption></figure>
               <figure><img src="bleu-minor-facade.webp" alt="Vue extérieure du projet Bleu Minor" loading="lazy"><figcaption>Façade et aménagement extérieur</figcaption></figure>
             </div>
+            
           </article>
-
-          <article class="space-project">
-            <h4>Salle de bains Perrin</h4>
-            <p>Une salle de bains sous combles où baignoire, douche et double vasque composent avec le bois et le blanc.</p>
-            <div class="space-gallery">
+          <article class="arch-case">
+            <header class="arch-case-head">
+              <p class="eyebrow">03 / Madinina</p>
+              <h4>Entre dedans et dehors.</h4>
+              <p>Une maison aux accents caribéens, ouverte sur la terrasse, la piscine et la végétation.</p>
+            </header>
+            <div class="arch-gallery">
+              <figure><img src="madinina-piscine-exterieur.webp" alt="Terrasse et piscine du projet Madinina" loading="lazy"><figcaption>Terrasse et espace piscine</figcaption></figure>
+              <figure><img src="madinina-sejour-cuisine-vue-large.webp" alt="Vue d’ensemble du séjour et de la cuisine Madinina" loading="lazy"><figcaption>Séjour et cuisine — vue d’ensemble</figcaption></figure>
+              <figure><img src="madinina-sejour-accent-corail.webp" alt="Salle à manger aux assises orange et mur terracotta, projet Madinina" loading="lazy"><figcaption>Séjour et salle à manger — mur terracotta</figcaption></figure>
+            </div>
+            <div class="arch-palette" aria-label="Palette d’ambiance"><span><i style="background:#b65c45"></i>Terracotta</span><span><i style="background:#df931f"></i>Safran</span><span><i style="background:#c7a16b"></i>Bois</span><span><i style="background:#f1e9da"></i>Ivoire</span><span><i style="background:#45613a"></i>Végétal</span></div>
+          </article>
+          <article class="arch-case">
+            <header class="arch-case-head">
+              <p class="eyebrow">04 / Habitat</p>
+              <h4>L’élégance du quotidien.</h4>
+              <p>Une salle de bains sous combles, pensée autour des usages, du bois et de la lumière.</p>
+            </header>
+            <div class="arch-gallery">
               <figure><img src="sdb-perrin-vue-generale.webp" alt="Vue générale de la salle de bains Perrin sous combles" loading="lazy"><figcaption>Vue générale</figcaption></figure>
               <figure><img src="sdb-perrin-baignoire-douche.webp" alt="Baignoire et douche dans la salle de bains Perrin" loading="lazy"><figcaption>Baignoire et douche</figcaption></figure>
             </div>
+            
           </article>
-        </div>
+          <p class="arch-note">Perspectives de conception · Palettes chromatiques interprétées à partir des ambiances.</p>
+          <a href="https://sites.google.com/view/archiflow-studio/nos-r%C3%A9alisations">Découvrir Archiflow Studio</a>
+        </article>
       </section>
       <section>
         <h2>Plusieurs expériences.<br>Un même fil rouge.</h2>
