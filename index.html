@@ -292,6 +292,20 @@
       .portfolio-signature .creative-lead { font-size: 19.6px; }
       #piloter > .intro { font-size: 19px; }
       @media (max-width: 700px) { .portfolio-signature .creative-lead { font-size: 16.1px; } }
+    
+      #contact { display:grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap:clamp(24px,5vw,56px); padding:clamp(22px,5vw,48px); color:#f5f1e8; }
+      #contact h2 { margin:0 0 20px; font-size:clamp(32px,4vw,48px); }
+      .contact-links { display:flex; flex-direction:column; align-items:flex-start; gap:12px; margin-top:28px; font-size:15px; }
+      #contact-form { min-width:0; display:flex; flex-direction:column; gap:8px; }
+      #contact-form label { font-size:14px; }
+      #contact-form input, #contact-form textarea { width:100%; min-width:0; background:#f5f1e8; color:#242724; border:1px solid #f5f1e8; border-radius:2px; padding:11px 12px; font:inherit; margin-bottom:8px; }
+      #contact-form textarea { resize:vertical; }
+      #contact-form button { background:#f5f1e8; color:#34463c; border:0; border-radius:2px; padding:13px 18px; font:600 16px system-ui,sans-serif; cursor:pointer; }
+      #contact-form button:disabled { opacity:.65; cursor:wait; }
+      #contact-form :focus-visible { outline:2px solid #242724; outline-offset:3px; }
+      .contact-privacy { font-size:12px; line-height:1.5; margin:4px 0 10px; }
+      #contact-status { margin:0; font-size:14px; }
+      @media(max-width:700px) { #contact { grid-template-columns:1fr; } }
     </style>
     <script type="application/ld+json">
       {
@@ -552,12 +566,48 @@
         <p class="eyebrow">Kevin Ravi</p>
       </section>
       <section class="contact" id="contact">
-        <h2>Construisons la suite.</h2>
-        <p>Ouvert aux opportunités professionnelles et aux collaborations.</p>
-        <a href="https://www.linkedin.com/in/kevinravi/" target="_blank" rel="noopener noreferrer">Échanger sur LinkedIn</a>
-        <a href="https://wa.me/33610362578?text=Bonjour%20Kevin%2C%20je%20viens%20de%20d%C3%A9couvrir%20votre%20portfolio%20et%20souhaiterais%20%C3%A9changer%20avec%20vous." target="_blank" rel="noopener noreferrer">Échanger sur WhatsApp</a>
+        <div>
+          <h2>Construisons la suite.</h2>
+          <p>Les belles aventures commencent souvent par une conversation. Parlons de vos projets, de vos ambitions et de ce que nous pourrions construire ensemble.</p>
+          <div class="contact-links"><a href="https://www.linkedin.com/in/kevinravi/" target="_blank" rel="noopener noreferrer">Échanger sur LinkedIn</a>
+            <a href="https://wa.me/33610362578?text=Bonjour%20Kevin%2C%20je%20viens%20de%20d%C3%A9couvrir%20votre%20portfolio%20et%20souhaiterais%20%C3%A9changer%20avec%20vous." target="_blank" rel="noopener noreferrer">Échanger sur WhatsApp</a></div>
+        </div>
+        <form id="contact-form" action="https://formspree.io/f/xaejlnyk" method="POST">
+          <label for="contact-name">Prénom et nom</label>
+          <input id="contact-name" name="name" autocomplete="name" required maxlength="120">
+          <label for="contact-email">Adresse e-mail</label>
+          <input id="contact-email" name="email" type="email" autocomplete="email" required maxlength="254">
+          <label for="contact-company">Entreprise (facultatif)</label>
+          <input id="contact-company" name="company" autocomplete="organization" maxlength="160">
+          <label for="contact-message">Votre message</label>
+          <textarea id="contact-message" name="message" rows="5" required maxlength="5000"></textarea>
+          <div hidden><label>Ne pas remplir<input name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+          <p class="contact-privacy">Les informations saisies sont transmises via Formspree à Kevin Ravi pour répondre à votre demande. Pour exercer vos droits sur vos données, écrivez à kevinravi.admin@protonmail.com. <a href="https://formspree.io/legal/privacy-policy/" target="_blank" rel="noopener noreferrer">Confidentialité Formspree</a>.</p>
+          <button type="submit">Échangeons ensemble →</button>
+          <p id="contact-status" role="status" aria-live="polite"></p>
+        </form>
       </section>
     </main>
     <footer><a href="#contact">Contactez-moi</a></footer>
+  <script>
+    (() => {
+      const form = document.getElementById('contact-form');
+      const status = document.getElementById('contact-status');
+      const button = form.querySelector('button[type="submit"]');
+      form.addEventListener('submit', async (event) => {
+        event.preventDefault();
+        button.disabled = true;
+        status.textContent = 'Envoi en cours…';
+        try {
+          const response = await fetch(form.action, {method:'POST', body:new FormData(form), headers:{Accept:'application/json'}});
+          if (!response.ok) throw new Error('Envoi refusé');
+          form.reset();
+          status.textContent = 'Merci pour votre message ! Je vous répondrai dès que possible.';
+        } catch {
+          status.textContent = 'Le message n’a pas pu être envoyé. Veuillez réessayer ou me contacter via LinkedIn ou WhatsApp.';
+        } finally { button.disabled = false; }
+      });
+    })();
+    </script>
   </body>
 </html>
